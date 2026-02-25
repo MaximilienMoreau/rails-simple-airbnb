@@ -7,3 +7,37 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+Flat.destroy_all
+
+Flat.create!(
+  name: "Light & Spacious Garden Flat London",
+  address: "10 Clifton Gardens London W9 1DT",
+  description: "A lovely summer feel for this spacious garden flat. Two double bedrooms, open plan living area, large kitchen and a beautiful conservatory",
+  price_per_night: 75,
+  number_of_guests: 3
+)
+
+Flat.create!(
+  name: "Stylish House Close to River Thames",
+  address: "5 Queensmill Road London SW6 6JP",
+  description: "Lovely house with garden, close to the Thames. Great for families.",
+  price_per_night: 65,
+  number_of_guests: 2
+)
+
+Flat.create!(
+  name: "St Pancras Clock Tower Guest Suite",
+  address: "Euston Rd London N1C 4QP",
+  description: "A mini apartment in the clock tower, super central and unique.",
+  price_per_night: 110,
+  number_of_guests: 2
+)
+
+Flat.create!(
+  name: "Cozy Studio in Paris",
+  address: "12 Rue Oberkampf, 75011 Paris",
+  description: "Small but cozy studio, perfect for a weekend in Paris.",
+  price_per_night: 90,
+  number_of_guests: 2
+)

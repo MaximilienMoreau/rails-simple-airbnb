@@ -1,0 +1,44 @@
+<div class="map-card my-4">
+  <div class="map-header">
+    <h3 class="map-title">
+      <i class="fa-solid fa-map-location-dot"></i>
+      Location
+    </h3>
+
+    <span class="map-pill">
+      <i class="fa-solid fa-location-crosshairs"></i>
+      <%= @flat.address %>
+    </span>
+  </div>
+
+  <div class="map-body">
+    <!-- blobs -->
+    <div class="map-blob park" style="left: 8%; top: 18%; width: 34%; height: 26%;"></div>
+    <div class="map-blob water" style="left: 60%; top: 16%; width: 30%; height: 22%; border-radius: 40px;"></div>
+    <div class="map-blob park" style="left: 62%; top: 64%; width: 26%; height: 22%;"></div>
+
+    <!-- roads -->
+    <div class="map-road main" style="left: -10%; top: 42%; width: 120%;"></div>
+    <div class="map-road" style="left: -15%; top: 60%; width: 90%; transform: rotate(9deg);"></div>
+    <div class="map-road" style="left: 10%; top: 22%; width: 70%; transform: rotate(-18deg);"></div>
+
+    <!-- pin + tooltip -->
+    <div class="map-pulse"></div>
+
+    <div class="map-tooltip">
+      <h6><%= @flat.name %></h6>
+      <p><%= @flat.address %></p>
+    </div>
+
+    <div class="map-pin">
+      <i class="fa-solid fa-location-dot"></i>
+    </div>
+
+    <!-- controls -->
+    <div class="map-controls">
+      <div class="map-btn" title="Zoom in"><i class="fa-solid fa-plus"></i></div>
+      <div class="map-btn" title="Zoom out"><i class="fa-solid fa-minus"></i></div>
+      <div class="map-btn" title="Center"><i class="fa-solid fa-crosshairs"></i></div>
+    </div>
+  </div>
+</div>
